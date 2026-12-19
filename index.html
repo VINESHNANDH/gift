@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy Birthday, MY LOML 🌸</title>
+<meta name="claude:search" content="A cute single-page pixel-art birthday website with a Minecraft cherry blossom theme. It has a typewriter love message, a live days-together counter, a memory timeline, chiptune music, and an interactive birthday cake with candles, confetti and a button to an photo album. Like a retro Minecraft birthday card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<div id="start"><div id="s1"></div><h1>for my favourite person</h1><button class="btn" id="go">▶ PRESS START</button><div style="font-size:20px">(turn your sound on 🔊)</div></div>
+<div id="np">♪</div><button class="btn" id="mute">♪ ON</button>
+<audio id="bgMusic" src="audio/bg-song.mp3" loop></audio>
+<canvas id="bg"></canvas><canvas id="conf"></canvas><div id="cur"></div>
+
+<section id="hero" data-track="hero" data-name="Chapter 1 · Hello">
+  <div class="px" style="color:var(--edge);font-size:12px">✿ it’s your day ✿</div>
+  <h1>HAPPY<br>BIRTHDAY</h1>
+  <h1 id="nm" style="font-size:clamp(16px,4.5vw,32px);color:#fff7a8"></h1>
+  <div class="px" style="font-size:10px;margin-top:20px">scroll down ▼</div>
+  <div class="deco" id="d1"></div><div class="grass"></div>
+</section>
+
+<section id="msg" data-track="msg" data-name="Chapter 2 · Soft words">
+  <h2>A LITTLE NOTE</h2>
+  <div class="panel"><div id="type"></div></div>
+  <div class="deco" id="d2"></div><div class="grass"></div>
+</section>
+
+<section id="timer" data-track="timer" data-name="Chapter 3 · Together">
+  <h2>TOGETHER FOR</h2>
+  <div class="panel"><div class="days" id="days">0</div><div class="px" style="font-size:12px">DAYS &amp; COUNTING</div>
+  <div class="hms"><div id="h">0<small>hrs</small></div><div id="m">0<small>min</small></div><div id="s">0<small>sec</small></div></div></div>
+  <div class="deco" id="d3"></div><div class="grass"></div>
+</section>
+
+<section id="story" data-track="story" data-name="Chapter 4 · Our story">
+  <h2>OUR STORY</h2>
+  <div class="tl" id="tl"></div>
+  <div class="grass"></div>
+</section>
+
+
+<section id="favourites" data-track="favs" data-name="Chapter 5 · The little things I love">
+  <h2>THE LITTLE THINGS I LOVE</h2>
+  <p class="chapter-intro">A few moments I wish I could keep in my pocket forever ♥</p>
+
+  <div class="favourite-gallery" id="favouriteGallery"></div>
+
+  <div class="song-dedication panel">
+    <div class="song-kicker">♪ A SONG JUST FOR YOU ♪</div>
+    <h3 id="songTitle">Your Song Title</h3>
+    <p id="songArtist">Artist Name</p>
+    <div class="record-wrap"><div class="record"><span>♥</span></div></div>
+    <audio id="dedicationAudio" controls preload="none">
+      Your browser does not support audio playback.
+    </audio>
+    <p id="songMessage" class="song-message">Write why this song reminds you of her.</p>
+  </div>
+
+  <div class="deco" id="d5"></div><div class="grass"></div>
+</section>
+
+<section id="cake" data-track="cake" data-name="Chapter 6 · Make a wish">
+  <h2>MAKE A WISH!</h2>
+  <div class="px" style="font-size:10px">tap a candle, or blow them all</div>
+  <div class="cake"><div class="candles" id="candles"></div><div class="lay l1"></div><div class="lay l2"></div><div class="lay l3"></div><div class="plate"></div></div>
+  <button class="btn" id="blow">💨 BLOW THE CANDLES</button>
+  <div id="wish" class="panel" hidden><div class="px" style="font-size:12px;color:var(--deep)">HAPPY BIRTHDAY MY LOVE ♥</div><div style="margin-top:10px">may every wish come true. i love you.</div><button class="btn" id="relight" style="font-size:10px">↻ relight</button></div>
+  <div class="deco" id="d6"></div><div class="grass"></div>
+</section>
+
+<section id="album" data-track="hero" data-name="Chapter 7 · Memories">
+  <h2>ONE LAST THING… </h2>
+  <a class="btn stone" id="albumBtn" href="#" target="_blank" rel="noopener">📸 ALBUM</a>
+  <div class="px" style="font-size:10px;margin-top:34px;color:var(--edge)">made with love, just for you ♥     - By Your Purushan</div>
+  <div class="deco" id="d7"></div><div class="grass"></div>
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
